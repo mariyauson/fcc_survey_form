@@ -1,0 +1,226 @@
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+
+<!-- 
+
+Hello Camper!
+
+For now, the test suite only works in Chrome! Please read the README below in the JS Editor before beginning. Feel free to delete this message once you have read it. Good luck and Happy Coding! 
+
+- The freeCodeCamp Team 
+
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>fcc survey form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+  <div id='MAIN-WRAP'>
+    <!-- B U T T O N -->
+    <a href='#wrap'><button id='start'>S T A R T</button></a>
+    <!-- b u t t o n ~ ~ ~ ~ ~ e n d -->
+    
+    <img id="titleimg" src="surveyformimage.png" height="74"/>
+    <!-- E X I T -->
+    <div id='exit'></div>
+    
+    <!--<div id='wrap-title'>
+
+      <div id='container'>
+        <div id='AAA'></div>
+        <div id='BBB'></div>
+        <div id='CCC'></div>
+        <div id='DDD'></div>
+        <div id='EEE'></div>
+        <div id='FFF'></div>
+        <div id='GGG'></div>
+
+        <div id='HHH'></div>
+        <div id='III'></div>
+        <div id='JJJ'></div>
+
+
+        <div id='KKK'></div>
+        <div id='LLL'></div>
+        <div id='MMM'></div>
+        <div id='NNN'></div>
+        <div id='OOO'></div>
+
+        <div id='PPP'></div>
+        <div id='QQQ'></div>
+        <div id='RRR'></div>
+        <div id='SSS'></div>
+        <div id='TTT'></div>
+
+        <div id='UUU'></div>
+        <div id='VVV'></div>
+        <div id='WWW'></div>
+        <div id='XXX'></div>
+        <div id='YYY'></div>
+        <div id='ZZZ'></div>
+
+        <div id='AA'></div>
+        <div id='BB'></div>
+        <div id='CC'></div>
+        <div id='DD'></div>
+        <div id='EE'></div>
+        <div id='FF'></div>
+        <div id='GG'></div>
+
+
+        <div id='HH'></div>
+        <div id='II'></div>
+        <div id='JJ'></div>
+        <div id='KK'></div>
+        <div id='LL'></div>
+        <div id='MM'></div>
+        <div id='NN'></div>
+        <div id='OO'></div>
+        <div id='PP'></div>
+        <div id='QQ'></div>
+        <div id='RR'></div>
+        <div id='SS'></div>
+        <div id='TT'></div>
+        <div id='UU'></div>
+        <div id='VV'></div>
+        <div id='WW'></div>
+        <div id='XX'></div>
+        <div id='YY'></div>
+        <div id='ZZ'></div>
+      </div>
+    -->
+
+      <!-- M U S H R O O M -->
+      <div id='mushroom'>
+        <div id='aa'></div>
+        <div id='bb'></div>
+        <div id='cc'></div>
+        <div id='dd'></div>
+        <div id='ee'></div>
+        <div id='ff'></div>
+        <div id='gg'></div>
+        <div id='hh'></div>
+        <div id='ii'></div>
+        <div id='jj'></div>
+        <div id='kk'></div>
+        <div id='ll'></div>
+        <div id='mm'></div>
+        <div id='nn'></div>
+        <div id='oo'></div>
+        <div id='pp'></div>
+        <div id='qq'></div>
+        <div id='rr'></div>
+        <div id='ss'></div>
+        <div id='tt'></div>
+        <div id='uu'></div>
+        <div id='vv'></div>
+        <div id='ww'></div>
+        <div id='xx'></div>
+        <div id='yy'></div>
+
+        <div id='aaa' class='red'></div>
+        <div id='bbb' class='red'></div>
+        <div id='ccc' class='red'></div>
+        <div id='ddd' class='red'></div>
+        <div id='eee' class='red'></div>
+        <div id='fff' class='red'></div>
+        <div id='ggg' class='red'></div>
+        <div id='hhh' class='red'></div>
+        <div id='iii' class='red'></div>
+        <div id='jjj' class='red'></div>
+        <div id='kkk' class='red'></div>
+        <div id='lll' class='red'></div>
+        <div id='mmm' class='red'></div>
+        <div id='nnn' class='red'></div>
+
+        <div id='Aa' class='white'></div>
+        <div id='Ba' class='white'></div>
+        <div id='Ca' class='white'></div>
+        <div id='Da' class='white'></div>
+        <div id='Ea' class='white'></div>
+        <div id='Fa' class='white'></div>
+        <div id='Ga' class='white'></div>
+        <div id='Ha' class='white'></div>
+        <div id='Ia' class='white'></div>
+        <div id='Ja' class='white'></div>
+        <div id='Ka' class='white'></div>
+        <div id='La' class='white'></div>
+
+        <div id='Ma' class='white'></div>
+        <div id='Na' class='white'></div>
+        <div id='Oa' class='white'></div>
+        <div id='Pa' class='white'></div>
+        <div id='Qa' class='white'></div>
+        <div id='Ra' class='white'></div>
+      </div>
+    </div> <!-- title wrap end -->
+    <!-- M U S H R O O M ~ ~ ~ ~ ~ E N D -->
+   
+
+    <h1 id='title'>Survey Form</h1>
+
+    <div id='wrap'>
+      <main>
+       
+        <form id='survey-form'>
+          <p id='description'>これはゲームじゃありません。ごめんなさい。</p>
+
+          <label id='name-label'><p>名前は何ですか。</p>
+          <input id='name' type='text' name='AAA' label='name-label' placeholder='enter your name' required/></label>
+          <hr>
+
+          <label id='email-label'><p>Eメールは</p>
+          <input id='email' type='email' name='AAA' label='email-label' placeholder='enter your email' required/></label>
+          <hr>
+      
+          <label id='number-label'><p>何歳ですか。</p>
+          <input id='number' type='number' min='0' max='130' name='AAA label='number-label placeholder='what is your age' </label>
+          <hr>
+          
+          <label><p>犬と猫、どちらが好きですか。</p>
+          <select id='dropdown' type='dropdown'>
+            <option value='dog'>犬</option>
+            <option value='cat'>猫</option>
+            <option value='unsure'> 無いです。</option>
+          </select>
+          </label>
+          <hr>
+
+          <label><p>ペン・りんご・パイナップル</p>
+          <input class='radio' type='radio' name='radiogroup' value='pen'>ペン
+          <input class='radio' type='radio' name='radiogroup' value='apple'>りんご
+          <input class='radio' type='radio' name='radiogroup' value='pineapple'>パイナップル
+          </label>
+          <hr>
+          
+          <label>
+            <p>これはOreoですね。</p>
+            <img src='https://i.ytimg.com/vi/C694Cdxt9CY/hqdefault.jpg' alt='oreo' width='120'>
+          
+            <p>これは何ですか。</p>
+            <img src='https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQsMM-8w2xuZRvehwFSQfTqzLJafsNJUz4p_9666cBRtzlSVUDA&usqp=CAU' alt='an oreo question' width='120'/><br>
+          
+            <input class='checkboxes' type='checkbox' name='checkboxes' value='x'>oreoreorere
+            <br>
+            <input class='checkboxes' type='checkbox' name='checkboxes' value='x'>oreo
+            <br>
+            <input class='checkboxes' type='checkbox' name='checkboxes' value='o'>rerereoooreoreore
+            <br>
+            <input class='checkboxes' type='checkbox' name='checkboxes' value='o'>oreeeeeeooreeeeeeeooreeeeeeo...
+            <br>
+            <input class='checkboxes' type='checkbox' name='checkboxes' value='x'>oooorereoooorereooo
+          </label>
+          <hr>
+         
+          <label><p>コメント</p>
+          <textarea rows='10' cols='30' name='commentbox' placeholder='enter a comment here'></textarea></label>
+
+          <button id='submit' type='submit' value='sumbitted' name='submit'>S E N D</button>
+          
+        </form>
+      </main>
+    </div>
+    </div>
+  </body>
+</html>
